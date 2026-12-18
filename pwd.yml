@@ -240,6 +240,8 @@ services:
     depends_on:
       configurator:
         condition: service_completed_successfully
+    ports:
+      - "9000:9000"
 
 volumes:
   db-data:
