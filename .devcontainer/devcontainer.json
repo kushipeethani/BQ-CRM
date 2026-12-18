@@ -10,6 +10,5 @@
       "label": "ERPNext",
       "onAutoForward": "notify"
     }
-  },
-  "postStartCommand": "docker compose -f pwd.yml up -d"
+  }
 }
